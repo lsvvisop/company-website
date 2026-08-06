@@ -1,4 +1,4 @@
-kname: Company Website CI
+name: Company Website CI
 
 on:
   workflow_dispatch:
